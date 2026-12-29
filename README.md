@@ -22,7 +22,7 @@
   <a href="https://www.rahulshrivastava.co.in"><img src="https://img.shields.io/badge/Website-rahulshrivastava.co.in-0B1426?style=flat-square&logo=googlechrome&logoColor=22D3EE" alt="Website"></a>
   <a href="https://www.linkedin.com/in/shriv-rahul/"><img src="https://img.shields.io/badge/LinkedIn-shriv--rahul-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:shrivastava.rahul97@gmail.com"><img src="https://img.shields.io/badge/Email-shrivastava.rahul97%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
-  <img src="https://img.shields.io/badge/Status-Open%20to%20SecOps%20roles%20·%20Immediate%20joiner-34D399?style=flat-square" alt="Open to work">
+  <img src="https://img.shields.io/badge/Status-Open%20to%20SecOps%20roles-34D399?style=flat-square" alt="Open to work">
 </p>
 
 ---
@@ -33,7 +33,8 @@
 # rahul.yaml — policy-as-code, applied to a career
 name:        Rahul Shrivastava
 role:        Security Operations Engineer
-experience:  "3+ years — SOC L2 @ WellMark Technology · freelance IR, SOC monitoring & VAPT"
+now:         "Cybersecurity & Infrastructure Engineer — security architecture, WAF and SIEM built from scratch"
+experience:  "3+ years — previously SOC L2 @ WellMark Technology · freelance IR, SOC monitoring & VAPT"
 operates:    [Splunk, Microsoft Sentinel, Google Chronicle, Defender XDR, Splunk SOAR, Palo Alto XSOAR]
 builds:      "Python automation that makes SOCs faster — and auditable"
 principles:
@@ -192,9 +193,10 @@ flowchart LR
 ---
 
 ### 🎯 Currently
+- 🏗️ Working as a **Cybersecurity & Infrastructure Engineer**: designing the security architecture and standing up WAF and SIEM from scratch
 - 📚 Studying for **Microsoft SC-200** and **CompTIA Security+**
 - 🔬 Hardening my builds with adversarial tests and evaluation data
-- 💼 Open to **Security Operations / SOC / Information Security Engineer** roles — ⚡ immediate joiner
+- 💼 Open to **Security Operations / SOC / Information Security Engineer** roles
 
 ---
 
